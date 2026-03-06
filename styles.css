@@ -1,0 +1,13 @@
+
+body{font-family:Arial;margin:0;background:#f4f6fa}
+.topbar{background:#1f4e79;color:white;padding:12px;display:flex;justify-content:space-between}
+.actions{display:flex;gap:10px}
+main{padding:20px;max-width:900px;margin:auto}
+section{background:white;padding:16px;margin-bottom:16px;border-radius:10px}
+button{background:#1f4e79;color:white;border:none;padding:8px 12px;border-radius:6px}
+input,textarea,select{width:100%;padding:8px;margin-top:6px;margin-bottom:8px}
+.customer{padding:6px 0;border-bottom:1px solid #eee}
+.todayItem{padding:6px 0}
+.overdueItem{color:#b00020;padding:4px 0}
+.kpiBox{display:flex;gap:20px}
+.kpiItem{background:#eef3fa;padding:10px;border-radius:6px}

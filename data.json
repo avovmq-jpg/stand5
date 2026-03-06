@@ -1,0 +1,2731 @@
+{
+  "version": "RouteTracker V5",
+  "cycle_days": 21,
+  "daily_target": 20,
+  "clusters": [
+    {
+      "cluster": "",
+      "route": ""
+    },
+    {
+      "cluster": "",
+      "route": ""
+    },
+    {
+      "cluster": "",
+      "route": ""
+    },
+    {
+      "cluster": "",
+      "route": ""
+    },
+    {
+      "cluster": "",
+      "route": ""
+    },
+    {
+      "cluster": "",
+      "route": ""
+    },
+    {
+      "cluster": "",
+      "route": ""
+    },
+    {
+      "cluster": "",
+      "route": ""
+    },
+    {
+      "cluster": "",
+      "route": ""
+    },
+    {
+      "cluster": "",
+      "route": ""
+    },
+    {
+      "cluster": "",
+      "route": ""
+    },
+    {
+      "cluster": "",
+      "route": ""
+    },
+    {
+      "cluster": "",
+      "route": ""
+    },
+    {
+      "cluster": "",
+      "route": ""
+    },
+    {
+      "cluster": "",
+      "route": ""
+    },
+    {
+      "cluster": "",
+      "route": ""
+    },
+    {
+      "cluster": "",
+      "route": ""
+    },
+    {
+      "cluster": "",
+      "route": ""
+    },
+    {
+      "cluster": "",
+      "route": ""
+    },
+    {
+      "cluster": "",
+      "route": ""
+    },
+    {
+      "cluster": "",
+      "route": ""
+    },
+    {
+      "cluster": "",
+      "route": ""
+    },
+    {
+      "cluster": "",
+      "route": ""
+    },
+    {
+      "cluster": "",
+      "route": ""
+    },
+    {
+      "cluster": "",
+      "route": ""
+    },
+    {
+      "cluster": "",
+      "route": ""
+    },
+    {
+      "cluster": "",
+      "route": ""
+    },
+    {
+      "cluster": "",
+      "route": ""
+    }
+  ],
+  "customers": [
+    {
+      "name": "Grand Lake Spur",
+      "suburb": "Moreleta Park",
+      "address": "680 Rubenstein Dr",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Bootlegger Coffee Co",
+      "suburb": "Moreleta Park",
+      "address": "Cnr Garsfontein & Rubenstein",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Hennies Moreleta",
+      "suburb": "Moreleta Park",
+      "address": "Cnr Garsfontein & Rubenstein",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Cape Town Fish Market",
+      "suburb": "Moreleta Park",
+      "address": "Cnr Garsfontein & Netcare St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Easy Tiger",
+      "suburb": "Moreleta Park",
+      "address": "Cnr Garsfontein & Netcare St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Franco's Pizzeria",
+      "suburb": "Moreleta Park",
+      "address": "Cnr Garsfontein & Netcare St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "23 on Rubenstein",
+      "suburb": "Moreleta Park",
+      "address": "680 Rubenstein Dr",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Bistro @ Fever Tree",
+      "suburb": "Moreleta Park",
+      "address": "Garsfontein Rd",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Hacker Jacks Driving Range",
+      "suburb": "Moreleta Park",
+      "address": "Moreleta Park",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Kimiad Golf Course",
+      "suburb": "Moreleta Park",
+      "address": "Wekker Rd",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Clann Time Kimiad",
+      "suburb": "Moreleta Park",
+      "address": "Wekker Rd",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Fore @ Kimiad",
+      "suburb": "Moreleta Park",
+      "address": "Wekker Rd",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Rosewood Terrace",
+      "suburb": "Moreleta Park",
+      "address": "Wekker Rd",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Rustica Restaurant",
+      "suburb": "Moreleta Park",
+      "address": "Wekker Rd",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Viking Pit",
+      "suburb": "Moreleta Park",
+      "address": "Wekker Rd",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "The Daily Coffee Co",
+      "suburb": "Moreleta Park",
+      "address": "680 Rubenstein Dr",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Top Dog",
+      "suburb": "Moreleta Park",
+      "address": "680 Rubenstein Dr",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Maverick Coffee",
+      "suburb": "Moreleta Park",
+      "address": "Cnr Garsfontein & Netcare St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Stoetbul Restaurant & Kroeg",
+      "suburb": "Moreleta Park",
+      "address": "Cnr Garsfontein & Netcare St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "The Daily Coffee",
+      "suburb": "Moreleta Park",
+      "address": "Cnr Garsfontein & Netcare St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Wok 'n Roll",
+      "suburb": "Moreleta Park",
+      "address": "Cnr Garsfontein & Netcare St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "NetCaf\u00e9 Pretoria East",
+      "suburb": "Moreleta Park",
+      "address": "Garsfontein Rd",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "The Terrace Restaurant",
+      "suburb": "Moreleta Park",
+      "address": "Garsfontein Rd",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Woodhill Country Club",
+      "suburb": "Moreleta Park",
+      "address": "Garsfontein Rd",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Andiccio24",
+      "suburb": "Equestria",
+      "address": "Cnr Lynnwood & Farm Rd",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Cappuccinos",
+      "suburb": "Equestria",
+      "address": "Cnr Lynnwood & Simon Vermooten",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Fournos Bakery",
+      "suburb": "Equestria",
+      "address": "Cnr Lynnwood & Simon Vermoeten",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Mugg & Bean",
+      "suburb": "Equestria",
+      "address": "Cnr Lynnwood & Simon Vermooten",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Oakridge Spur",
+      "suburb": "Equestria",
+      "address": "Cnr Lynnwood & Simon Vermooten",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Ocean Basket",
+      "suburb": "Equestria",
+      "address": "Cnr Lynnwood & Simon Vermooten",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Panarottis",
+      "suburb": "Equestria",
+      "address": "Cnr Lynnwood & Simon Vermooten",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Wimpy",
+      "suburb": "Equestria",
+      "address": "Cnr Lynnwood & Simon Vermooten",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Yamakado Sushi",
+      "suburb": "Equestria",
+      "address": "Cnr Lynnwood & Simon Vermooten",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Food Factory",
+      "suburb": "Equestria",
+      "address": "Solomon Mahlangu",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Flattery Bakery & Bistro",
+      "suburb": "Equestria",
+      "address": "Cnr Lynnwood & Solomon Mahlangu",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Pizza Baby!",
+      "suburb": "Equestria",
+      "address": "Cnr Lynnwood & Solomon Mahlangu",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Ribs & Burgers",
+      "suburb": "Equestria",
+      "address": "Cnr Lynnwood & Solomon Mahlangu",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Turn 'n Tender",
+      "suburb": "Equestria",
+      "address": "Cnr Lynnwood & Solomon Mahlangu",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "River fall spur",
+      "suburb": "Faerie Glen",
+      "address": "nan",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Square Time Caf\u00e9",
+      "suburb": "Faerie Glen",
+      "address": "Haymeadow Crescent",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Haymeadow Hub",
+      "suburb": "Faerie Glen",
+      "address": "Haymeadow Cres",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "La Fiamma",
+      "suburb": "Faerie Glen",
+      "address": "Selikats Causeway",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Thirst @ 28 Degrees East",
+      "suburb": "Faerie Glen",
+      "address": "Selikats Causeway",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Motherland Coffee",
+      "suburb": "Faerie Glen",
+      "address": "Solomon Mahlangu",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Grafters",
+      "suburb": "Faerie Glen",
+      "address": "Cnr Solomon Mahlangu & Olympus",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Hinterland",
+      "suburb": "Faerie Glen",
+      "address": "Cnr Solomon Mahlangu & Olympus",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Karoo Caf\u00e9",
+      "suburb": "Faerie Glen",
+      "address": "Cnr Solomon Mahlangu & Olympus",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "The Daily Coffee Caf\u00e9",
+      "suburb": "Faerie Glen",
+      "address": "Cnr Solomon Mahlangu & Olympus",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Blos Bakkery",
+      "suburb": "Faerie Glen",
+      "address": "Cnr Olympus Rd & Leander St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Blos Caf\u00e9",
+      "suburb": "Faerie Glen",
+      "address": "Cnr Olympus Rd & Leander St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "The Bunker",
+      "suburb": "Faerie Glen",
+      "address": "Cnr Olympus Rd & Leander St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Friendly Sushi",
+      "suburb": "Faerie Glen",
+      "address": "Cnr Olympus Dr & Achilles",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Italio",
+      "suburb": "Faerie Glen",
+      "address": "Cnr Olympus Dr & Achilles",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "The Wild Caf\u00e9",
+      "suburb": "Faerie Glen",
+      "address": "Cnr Olympus Dr & Achilles",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Beira Alta",
+      "suburb": "Waterkloof Glen",
+      "address": "181 Aramist Ave",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "EL&N London",
+      "suburb": "Waterkloof Glen",
+      "address": "181 Aramist Ave",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Forti Grill",
+      "suburb": "Waterkloof Glen",
+      "address": "181 Aramist Ave",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "George's Grill House",
+      "suburb": "Waterkloof Glen",
+      "address": "181 Aramist Ave",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "KOI",
+      "suburb": "Waterkloof Glen",
+      "address": "181 Aramist Ave",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "La Parada",
+      "suburb": "Waterkloof Glen",
+      "address": "181 Aramist Ave",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Old Town Italy",
+      "suburb": "Waterkloof Glen",
+      "address": "181 Aramist Ave",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Salsa Mexican Grill",
+      "suburb": "Waterkloof Glen",
+      "address": "181 Aramist Ave",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Something's Cooking",
+      "suburb": "Waterkloof Glen",
+      "address": "181 Aramist Ave",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Tashas",
+      "suburb": "Waterkloof Glen",
+      "address": "181 Aramist Ave",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "The Capital Trilogy",
+      "suburb": "Waterkloof Glen",
+      "address": "209 Aramist Ave",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "The Maslow Time Square",
+      "suburb": "Waterkloof Glen",
+      "address": "209 Aramist Ave",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Crawdaddy's Menlyn",
+      "suburb": "Waterkloof Glen",
+      "address": "402 Mendelssohn St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Arapaho Spur",
+      "suburb": "Menlyn",
+      "address": "Atterbury Rd & Lois Ave",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Bakka Cafe & Grill",
+      "suburb": "Menlyn",
+      "address": "Atterbury Rd & Lois Ave",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Baobab",
+      "suburb": "Menlyn",
+      "address": "Atterbury Rd & Lois Ave",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Casa Bella",
+      "suburb": "Menlyn",
+      "address": "Atterbury Rd & Lois Ave",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Food Chain Buffet",
+      "suburb": "Menlyn",
+      "address": "Atterbury Rd & Lois Ave",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Hard Rock Cafe",
+      "suburb": "Menlyn",
+      "address": "Atterbury Rd & Lois Ave",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Moo Moo",
+      "suburb": "Menlyn",
+      "address": "Atterbury Rd & Lois Ave",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "City Lodge Lynnwood",
+      "suburb": "Menlyn",
+      "address": "Lynnwood",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Menlyn Boutique Hotel",
+      "suburb": "Menlyn",
+      "address": "Menlyn",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Summit Skybar",
+      "suburb": "Menlyn",
+      "address": "209 Aramist Ave",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Aroma Coffee",
+      "suburb": "Shere",
+      "address": "4 Graham Rd",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Crawdaddy's Silver Lakes",
+      "suburb": "Shere",
+      "address": "4 Graham Rd",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "La Coco C",
+      "suburb": "Shere",
+      "address": "4 Graham Rd",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Bossa",
+      "suburb": "Silver Lakes",
+      "address": "Cnr Graham & Silver Lakes Rd",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Doppio Zero",
+      "suburb": "Silver Lakes",
+      "address": "Cnr Graham & Silver Lakes Rd",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Silver Woods Spur",
+      "suburb": "Silver Lakes",
+      "address": "Cnr Graham & Silver Lakes Rd",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Tranna Indian",
+      "suburb": "Silver Lakes",
+      "address": "Cnr Graham & Silver Lakes Rd",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Papachinos Silverlakes",
+      "suburb": "Silver Lakes",
+      "address": "Cnr Graham & Silver Lakes Rd",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Caf\u00e9 41",
+      "suburb": "Silver Lakes",
+      "address": "La Quinta St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Fairways Restaurant",
+      "suburb": "Silver Lakes",
+      "address": "La Quinta St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Silver Lakes Clubhouse",
+      "suburb": "Silver Lakes",
+      "address": "La Quinta St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Bespoke",
+      "suburb": "Shere",
+      "address": "nan",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Baglios",
+      "suburb": "Erasmuskloof",
+      "address": "478 Koedoesnek Ave",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Fireroom",
+      "suburb": "Erasmuskloof",
+      "address": "478 Koedoesnek Ave",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Lucky Bread",
+      "suburb": "Erasmuskloof",
+      "address": "478 Koedoesnek Ave",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Rockets",
+      "suburb": "Erasmuskloof",
+      "address": "478 Koedoesnek Ave",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Wood & Fire",
+      "suburb": "Erasmuskloof",
+      "address": "478 Koedoesnek Ave",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Coyote Creek Spur",
+      "suburb": "Erasmuskloof",
+      "address": "478 Koedoesnek Ave",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Boma Restaurant",
+      "suburb": "Erasmuskloof",
+      "address": "501 Jochemus St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "PLTFRM",
+      "suburb": "Erasmuskloof",
+      "address": "501 Jochemus St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Wijntuin",
+      "suburb": "Erasmuskloof",
+      "address": "501 Jochemus St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "LM Restaurant",
+      "suburb": "Val de Grace",
+      "address": "Val de Grace",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Rocket 88 Bar and Braai",
+      "suburb": "Val de Grace",
+      "address": "Val de Grace",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Sooper",
+      "suburb": "Val de Grace",
+      "address": "66 Watermeyer St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Machics Restaurant",
+      "suburb": "Die Wilgers",
+      "address": "678 Denneboom Rd",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Coffee Couture",
+      "suburb": "Die Wilgers",
+      "address": "553 Denneboom Rd",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Wiesenhof",
+      "suburb": "Die Wilgers",
+      "address": "553 Denneboom Rd",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "The Brazen Head",
+      "suburb": "Die Wilgers",
+      "address": "Cnr Rossouw St & Knysna Ave",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Buffelsfontein Beesboerdery",
+      "suburb": "Die Wilgers",
+      "address": "Cnr Rossouw St & Knysna Ave",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Punjabi Kitchen",
+      "suburb": "Die Wilgers",
+      "address": "Cnr Rossouw St & Knysna Ave",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Texican Eatery",
+      "suburb": "Die Wilgers",
+      "address": "Cnr Rossouw St & Knysna Ave",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Hennies Die Wilgers",
+      "suburb": "Die Wilgers",
+      "address": "Cnr Willow & Rossouw St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Piatto",
+      "suburb": "Die Wilgers",
+      "address": "Willow Crossing",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Ridgeback Village",
+      "suburb": "Die Wilgers",
+      "address": "Die Wilgers",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Zappas Sports Bar & Grill",
+      "suburb": "Murrayfield",
+      "address": "378 Rossouw St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Hennies Silver Lakes",
+      "suburb": "Six Fountains",
+      "address": "Cnr Solomon Mahlangu & Bendeman",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "PepperTree",
+      "suburb": "Constantia Park",
+      "address": "Constantia Park Opikopi",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Annam Viet Cuisine",
+      "suburb": "Constantia Park",
+      "address": "Forest Walk",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Pizza Yiro",
+      "suburb": "Garsfontein",
+      "address": "nan",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Zest Bistro",
+      "suburb": "Garsfontein",
+      "address": "Garsfontein",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Barra di Pane",
+      "suburb": "Elardus Park",
+      "address": "859 Barnard St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Mescalero Spur",
+      "suburb": "Mamelodi",
+      "address": "Denlyn Mall",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Baltimore Spur",
+      "suburb": "Mamelodi",
+      "address": "Mall of Mamelodi",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Pebble Rock",
+      "suburb": "Roodeplaat",
+      "address": "Roodeplaat",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Sable Hills",
+      "suburb": "Roodeplaat",
+      "address": "Roodeplaat",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Casbah Roadhouse",
+      "suburb": "Gezina",
+      "address": "557 10th Ave",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Crisp Health Cafe",
+      "suburb": "Gezina",
+      "address": "Tswelopele Building, Dr Savage Rd",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Denver Spur",
+      "suburb": "Queenswood",
+      "address": "Cnr Soutpansberg Rd & Stead Ave",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Toni's Pizza Co",
+      "suburb": "Queenswood",
+      "address": "Cnr Soutpansberg Rd & Stead Ave",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Woolworths Caf\u00e9",
+      "suburb": "Queenswood",
+      "address": "Cnr Soutpansberg Rd & Stead Ave",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Ribshack Rocofellas",
+      "suburb": "Queenswood",
+      "address": "210 Stead Ave",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Brewers Garden",
+      "suburb": "Waverley",
+      "address": "Waverley Plaza",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Oppiplaas",
+      "suburb": "Waverley",
+      "address": "Waverley Plaza",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Waverley Spur",
+      "suburb": "Waverley",
+      "address": "Waverley Plaza",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Oppistasie",
+      "suburb": "Les Marais",
+      "address": "Daspoort/Moot",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Wiesenhof/Coffee Couture",
+      "suburb": "Les Marais",
+      "address": "696 5th Ave",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "1892 Sinkhuis",
+      "suburb": "Rietondale",
+      "address": "Rietondale",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "La Pentola",
+      "suburb": "Riviera",
+      "address": "Riviera",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Hennies Moot",
+      "suburb": "Villieria",
+      "address": "Cnr 24th Ave & Terblanche St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "23 on Hazelwood",
+      "suburb": "Hazelwood",
+      "address": "Oaktree Avenue",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Cowfish",
+      "suburb": "Hazelwood",
+      "address": "Oaktree Avenue",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Alfie's Italian Caf\u00e9",
+      "suburb": "Hazelwood",
+      "address": "16th Street",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Alfie's Pizzeria",
+      "suburb": "Hazelwood",
+      "address": "16th Street",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "BakeHouse",
+      "suburb": "Hazelwood",
+      "address": "16th Street",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Culture Club Tapas",
+      "suburb": "Hazelwood",
+      "address": "16th Street",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Double Dutch",
+      "suburb": "Hazelwood",
+      "address": "16th Street",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Elvis Brew",
+      "suburb": "Hazelwood",
+      "address": "16th Street",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Golden Hour Asian Grill House",
+      "suburb": "Hazelwood",
+      "address": "The Club Retail",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Beefcakes",
+      "suburb": "Hazelwood",
+      "address": "Cnr Dely Rd & 18th St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Hogshead",
+      "suburb": "Hazelwood",
+      "address": "Cnr Dely Rd & 18th St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Hudson's Burger Joint",
+      "suburb": "Hazelwood",
+      "address": "Cnr Dely Rd & 18th St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Life Grand Cafe",
+      "suburb": "Hazelwood",
+      "address": "Cnr Dely Rd & 18th St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Lotus Thai",
+      "suburb": "Hazelwood",
+      "address": "Oaktree Avenue",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Pantry by Marble",
+      "suburb": "Hazelwood",
+      "address": "Oaktree Avenue",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Spout Coffee Co",
+      "suburb": "Hazelwood",
+      "address": "Oaktree Avenue",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "No. 89",
+      "suburb": "Hazelwood",
+      "address": "16th Street",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Peaches",
+      "suburb": "Hazelwood",
+      "address": "16th Street",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Raya",
+      "suburb": "Hazelwood",
+      "address": "16th Street",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Smoke",
+      "suburb": "Hazelwood",
+      "address": "16th Street",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Taso's Bar & Grill",
+      "suburb": "Hazelwood",
+      "address": "16th Street",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "The Fat Zebra",
+      "suburb": "Hazelwood",
+      "address": "16th Street",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "The Ground",
+      "suburb": "Hazelwood",
+      "address": "16th Street",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Ostra Champagne & Oyster Bar",
+      "suburb": "Hazelwood",
+      "address": "The Club Retail",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Lupa Osteria",
+      "suburb": "Hazelwood",
+      "address": "Cnr Dely Rd & 18th St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Pachas",
+      "suburb": "Hazelwood",
+      "address": "Cnr Dely Rd & 18th St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "The Rock",
+      "suburb": "Hazelwood",
+      "address": "Cnr Dely Rd & 18th St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Upper Eastside",
+      "suburb": "Hazelwood",
+      "address": "Maroelana Street",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Doppio Zero Lynnridge",
+      "suburb": "Lynnwood",
+      "address": "Lynnridge",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "La Madeleine",
+      "suburb": "Lynnwood",
+      "address": "Lynnridge",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "1855",
+      "suburb": "Lynnwood",
+      "address": "4 Daventry St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Col'Cacchio",
+      "suburb": "Lynnwood",
+      "address": "4 Daventry St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Forti Too",
+      "suburb": "Lynnwood",
+      "address": "4 Daventry St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "16th by KOI",
+      "suburb": "Lynnwood",
+      "address": "The Capital Trilogy",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Agrilla Meet & Cocktail Bar",
+      "suburb": "Lynnwood",
+      "address": "Lynnwood",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Caf\u00e9 Estreito",
+      "suburb": "Lynnwood",
+      "address": "Lynnwood",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Fermier Restaurant",
+      "suburb": "Lynnwood",
+      "address": "141 Lynnwood Road The Willows",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Hillside Tavern",
+      "suburb": "Lynnwood",
+      "address": "320 The Hillside St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Hooked Coffee",
+      "suburb": "Lynnwood",
+      "address": "Lynnwood",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Casa Toscana Lodge",
+      "suburb": "Lynnwood",
+      "address": "Lynnwood",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Stackers",
+      "suburb": "Lynnwood",
+      "address": "4 Daventry St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Stephnie's",
+      "suburb": "Lynnwood",
+      "address": "4 Daventry St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "TriBeCa Standard",
+      "suburb": "Lynnwood",
+      "address": "4 Daventry St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Vee & Forti Wine Bar",
+      "suburb": "Lynnwood",
+      "address": "4 Daventry St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Vovo Telo",
+      "suburb": "Lynnwood",
+      "address": "4 Daventry St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "MacGregors Guest House",
+      "suburb": "Lynnwood",
+      "address": "Lynnwood",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Waterfalls Boutique Hotel",
+      "suburb": "Lynnwood",
+      "address": "Lynnwood",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Oyama Sushi",
+      "suburb": "Lynnwood",
+      "address": "Gift Acres",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Safari Restaurant",
+      "suburb": "Lynnwood",
+      "address": "Lynnwood",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Sorcery Coffee",
+      "suburb": "Lynnwood",
+      "address": "Lynnwood",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Stef's Table",
+      "suburb": "Lynnwood",
+      "address": "Lynnwood",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Blue Crane Restaurant",
+      "suburb": "Brooklyn",
+      "address": "156 Melk St Nieuw Muckleneuk",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Brooklyn Cafe",
+      "suburb": "Brooklyn",
+      "address": "Brooklyn Guest House",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Kulture Restaurant",
+      "suburb": "Brooklyn",
+      "address": "Brooklyn",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "PepperTree Restaurant",
+      "suburb": "Brooklyn",
+      "address": "581 Verdi St Constantia Park",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Crawdaddy's Brooklyn",
+      "suburb": "Brooklyn",
+      "address": "Cnr Middel & Dey St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Geet Indian",
+      "suburb": "Brooklyn",
+      "address": "338 Bronkhorst St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Kream",
+      "suburb": "Brooklyn",
+      "address": "338 Bronkhorst St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Lucky Bread Co",
+      "suburb": "Brooklyn",
+      "address": "338 Bronkhorst St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Padbok Thai",
+      "suburb": "Brooklyn",
+      "address": "338 Bronkhorst St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Pasta Barra",
+      "suburb": "Brooklyn",
+      "address": "338 Bronkhorst St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Phoenix Spur",
+      "suburb": "Brooklyn",
+      "address": "338 Bronkhorst St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Apogee Boutique Hotel & Spa",
+      "suburb": "Brooklyn",
+      "address": "Brooklyn",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "A Taste Of Africa",
+      "suburb": "Hatfield",
+      "address": "Hatfield",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Africa Restaurant and Bar",
+      "suburb": "Hatfield",
+      "address": "Hatfield",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Blue Room Hatfield",
+      "suburb": "Hatfield",
+      "address": "Hatfield",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Bravo Pizzeria Hatfield",
+      "suburb": "Hatfield",
+      "address": "Hatfield",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Caf\u00e9nio",
+      "suburb": "Hatfield",
+      "address": "235 Hilda St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Catemba Portuguese",
+      "suburb": "Hatfield",
+      "address": "Gautrain area",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "GH On Festival (Greenhouse on Festival)",
+      "suburb": "Hatfield",
+      "address": "354 Festival St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Namaskar Restaurant",
+      "suburb": "Hatfield",
+      "address": "Hatfield",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Ocean Basket Hatfield",
+      "suburb": "Hatfield",
+      "address": "Hatfield",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Papa's at The Yard",
+      "suburb": "Hatfield",
+      "address": "Hatfield",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Relish Restaurant & Bar",
+      "suburb": "Hatfield",
+      "address": "Hatfield",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Duncan Yard",
+      "suburb": "Hatfield",
+      "address": "121 Thomson Street",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "City Lodge Hatfield",
+      "suburb": "Hatfield",
+      "address": "1141 Burnett St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Garden Court Hatfield",
+      "suburb": "Hatfield",
+      "address": "Hatfield",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Protea Hotel Hatfield",
+      "suburb": "Hatfield",
+      "address": "Hatfield",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Protea Hotel Loftus Park",
+      "suburb": "Hatfield",
+      "address": "Hatfield",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Cattle Baron",
+      "suburb": "Arcadia",
+      "address": "416 Kirkness St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Seattle Coffee",
+      "suburb": "Arcadia",
+      "address": "416 Kirkness St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Skyline Rooftop",
+      "suburb": "Arcadia",
+      "address": "416 Kirkness St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Halwas African Restaurant",
+      "suburb": "Arcadia",
+      "address": "Central",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Savannah Cafe",
+      "suburb": "Arcadia",
+      "address": "Central",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Zemara Restaurant",
+      "suburb": "Arcadia",
+      "address": "Arcadia",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Magnolia Restaurant",
+      "suburb": "Arcadia",
+      "address": "643 Stanza Bopape St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Pepper Tree Restaurant",
+      "suburb": "Arcadia",
+      "address": "Arcadia",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Rockefeller Restaurant",
+      "suburb": "Arcadia",
+      "address": "Arcadia",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "The Oasis",
+      "suburb": "Arcadia",
+      "address": "Arcadia",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "As Greek As It Gets",
+      "suburb": "Menlo Park",
+      "address": "Cnr 13th St & Thomas Edison",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Capital Craft",
+      "suburb": "Menlo Park",
+      "address": "Cnr 13th St & Thomas Edison",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Clouds Coffee",
+      "suburb": "Menlo Park",
+      "address": "Cnr 13th St & Thomas Edison",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Kapstadt Brauhaus",
+      "suburb": "Menlo Park",
+      "address": "Cnr 13th St & Thomas Edison",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Plan B Bistro",
+      "suburb": "Menlo Park",
+      "address": "Cnr 13th St & Thomas Edison",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "LM in the East",
+      "suburb": "Menlo Park",
+      "address": "Lynnwood",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "The Rasmus",
+      "suburb": "Menlo Park",
+      "address": "Erasmusrand",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "BICCCS",
+      "suburb": "Groenkloof",
+      "address": "George Storrar Dr",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Groenkloof Cafeteria",
+      "suburb": "Groenkloof",
+      "address": "UP Groenkloof Campus",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Blue Crane",
+      "suburb": "Waterkloof",
+      "address": "241 Sidney St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "N9ne catering",
+      "suburb": "Waterkloof",
+      "address": "241 Sidney St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Hennies Waterkloof",
+      "suburb": "Waterkloof",
+      "address": "Cnr Main Ave & Crown Lane",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Waterkloof Golf Club Restaurant",
+      "suburb": "Waterkloof",
+      "address": "Waterkloof Golf Estate",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Priva",
+      "suburb": "Waterkloof",
+      "address": "Waterkloof",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "De Kloof",
+      "suburb": "Groenkloof",
+      "address": "Waterkloof Golf Estate",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Castello Di Monte",
+      "suburb": "Waterkloof",
+      "address": "Waterkloof",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Colbyn Golf Park",
+      "suburb": "Colbyn",
+      "address": "148 Amos St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Lollipop Roadhouse",
+      "suburb": "Colbyn",
+      "address": "Colbyn, Stanza Bopape St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Tannie Evita's",
+      "suburb": "Colbyn",
+      "address": "Colbyn border",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "NetCaf\u00e9 Jakaranda",
+      "suburb": "Muckleneuk",
+      "address": "213 Middelberg St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "The Coffee Caf\u00e9",
+      "suburb": "Muckleneuk",
+      "address": "255 Bourke st",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Goddess Caf\u00e9",
+      "suburb": "Waterkloof Heights",
+      "address": "103 Club Avenue",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Prosopa",
+      "suburb": "Waterkloof Heights",
+      "address": "103 Club Avenue",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Ritrovo Ristorante",
+      "suburb": "Waterkloof Heights",
+      "address": "103 Club Avenue",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Piccola Italia",
+      "suburb": "Monument Park",
+      "address": "Monument Park Centre",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Baking Giant",
+      "suburb": "Maroelana",
+      "address": "27 Maroelana St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Checkers FX Deli",
+      "suburb": "Maroelana",
+      "address": "27 Maroelana St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Kitamu",
+      "suburb": "Maroelana",
+      "address": "27 Maroelana St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "L'\u00e9pis Dor\u00e9",
+      "suburb": "Maroelana",
+      "address": "27 Maroelana St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Mezetaki",
+      "suburb": "Maroelana",
+      "address": "27 Maroelana St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Plat\u014d Coffee",
+      "suburb": "Maroelana",
+      "address": "27 Maroelana St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "West Caf\u00e9",
+      "suburb": "Maroelana",
+      "address": "27 Maroelana St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Maroelana Sun",
+      "suburb": "Maroelana",
+      "address": "Cnr Maroelana & Mackenzie St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Nando's",
+      "suburb": "Maroelana",
+      "address": "Cnr Maroelana & Mackenzie St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "The Old Girl",
+      "suburb": "Maroelana",
+      "address": "Cnr Maroelana & Mackenzie St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "The Coffee Cult",
+      "suburb": "Maroelana",
+      "address": "Mackenzie St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Heritage Lifestyle Restaurant",
+      "suburb": "Sunnyside",
+      "address": "Pretoria East",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Tshwane Lifestyle",
+      "suburb": "Tshwane",
+      "address": "East",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Baobab Cafe & Grill",
+      "suburb": "Montana",
+      "address": "Montana",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Bravo Pizzeria Montana",
+      "suburb": "Montana",
+      "address": "Montana",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Green Olive Restaurant",
+      "suburb": "Montana",
+      "address": "Derdepoort",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "The Willow Tree",
+      "suburb": "Montana",
+      "address": "Montana",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Burger box drive tru",
+      "suburb": "Montana",
+      "address": "nan",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Food Chain",
+      "suburb": "Montana",
+      "address": "Cnr Dr Van Der Merwe & Zambesi",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Wakita Spur",
+      "suburb": "Montana",
+      "address": "Cnr Dr Van Der Merwe & Zambesi",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Mikes Kitchen",
+      "suburb": "Montana",
+      "address": "nan",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Montanellis",
+      "suburb": "Montana",
+      "address": "nan",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "NetCaf\u00e9 Montana",
+      "suburb": "Montana",
+      "address": "Cnr Dr. Swanepoel & Rooitees",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Crawdaddy's Zambezi",
+      "suburb": "Montana Park",
+      "address": "Sefako Makgatho Dr",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Hennies Montana",
+      "suburb": "Montana Park",
+      "address": "Sefako Makgatho Dr",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Akasia Golf Club",
+      "suburb": "Akasia",
+      "address": "Akasia",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "John Dory's",
+      "suburb": "Akasia",
+      "address": "Cnr Heinrich & Old Brits Rd",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Sacramento Spur",
+      "suburb": "Akasia",
+      "address": "Cnr Heinrich & Old Brits Rd",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Tawny Creek Spur",
+      "suburb": "Akasia",
+      "address": "Grafenheim Str, Ninapark",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Casta Diva",
+      "suburb": "Florauna",
+      "address": "Florauna",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Khuwana Tavern",
+      "suburb": "Hillside",
+      "address": "Pretoria North suburb",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Villa San Giovanni",
+      "suburb": "Wonderboom",
+      "address": "Wonderboom Airport",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Arrow Ridge Spur",
+      "suburb": "Wonderboom",
+      "address": "Cnr Lavender & Sefako Makgatho",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Kota Joe Roadhouse",
+      "suburb": "Wonderboom",
+      "address": "Lavender Rd & Pietro St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Tonkawa Spur",
+      "suburb": "Doornpoort",
+      "address": "N1 Petroport",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Quagga Spur",
+      "suburb": "Pretoria West",
+      "address": "Cnr Quagga & Church St",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Top Grill Roadhouse",
+      "suburb": "Pretoria West",
+      "address": "Pretoria West",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "La Vie Lente",
+      "suburb": "Tierpoort",
+      "address": "Far East",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Rosemary Hill",
+      "suburb": "Rosemary Hill",
+      "address": "Boschkop",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    },
+    {
+      "name": "Cullinan Eateries",
+      "suburb": "Cullinan",
+      "address": "Cullinan",
+      "cluster": "",
+      "status": "prospect",
+      "last_visit": null,
+      "visits": 0
+    }
+  ]
+}
